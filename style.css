@@ -1,0 +1,47 @@
+body{
+
+}
+.contenu{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.partie_gauche{
+    display: flex;
+    flex-direction: column;
+    padding: 7px 10px;
+    gap: 20px;
+}
+
+h1{
+    text-align: center;
+   
+}
+
+.boutton{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    
+}
+#valider_but{
+    padding: 7px 20px;
+    background-color: aliceblue;
+}
+
+#annuler_but{
+    padding: 7px 20px;
+    background-color: aliceblue;
+}
+#colorer_but{
+    background-color: aliceblue;
+}
+
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 7px 14px;;
+}
