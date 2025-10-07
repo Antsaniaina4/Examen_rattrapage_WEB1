@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEPENSE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenu">
+        <div class="partie_gauche">
+            <h1>Creer un Depense</h1>
+            <input type="text" placeholder="Nom du depense">
+            <input type="text" placeholder="Montant de la depense en Ariary">
+            <select id="Nourriture">
+                <option value="Nourriture">Nourriture</option>
+                <option value="Transport">Transport</option>
+                <option value="Materiel">Materiel</option>
+            </select>
+            <div class="boutton">
+                <button id="valider_but" >Valider</button>
+                <button id="annuler_but">Annuler</button>
+            </div>
+            <button id="colorer_but"> Colorer les depenses en nourriture  </button>
+
+        </div>
+        <div class="partie_droite">
+             <table>
+                <tr>
+                    <th>Nom du depense</th>
+                    <th>Montant de la depense en Ariary</th>
+                    <th>Type de depense</th>
+                </tr>
+                <tr>
+                    <td>Dejeuner</td>
+                    <td>5000</td>
+                    <td>Nourriture</td>
+                </tr>
+                <tr>
+                    <td>Taxi</td>
+                    <td>3000</td>
+                    <td>Transport</td>
+                </tr>
+                <tr>
+                    <td>USB</td>
+                    <td>7000</td>
+                    <td>Materiel</td>
+                </tr>
+             </table>
+    </div>
+</body>
+</html>
